@@ -1,0 +1,14 @@
+{
+  "name": "Controle Financeiro — Island Pro Grappling",
+  "short_name": "Island Financeiro",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#081127",
+  "theme_color": "#0033a0",
+  "icons": [
+    { "src": "icone_island.png", "sizes": "256x256", "type": "image/png" },
+    { "src": "icone_island.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

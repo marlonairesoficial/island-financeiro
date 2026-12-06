@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR" class="escuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Island Financeiro">
+<meta name="theme-color" content="#001f66">
+<title>Controle Financeiro — Island Pro Grappling</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone_island.png">
+<link rel="icon" href="icone_island.svg">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="casca">
+  <aside class="lateral" id="lateral">
+    <div class="lat-marca">
+      <img src="island_menu_branco.png" alt="" width="40" height="52">
+      <div><strong>Island Pro Grappling</strong><span>Controle Financeiro</span></div>
+    </div>
+    <nav class="abas" id="abas" aria-label="Páginas"></nav>
+    <div class="lat-pe">
+      <button class="bt-lat" id="bt-opcoes"><i class="ico" style="--i:url(icones/menu.svg)"></i>Menu</button>
+      <span class="copia" id="status-copia"></span>
+    </div>
+  </aside>
+  <div class="fundo-menu" id="fundo-menu"></div>
+
+  <main class="conteudo">
+    <header class="topo">
+      <button class="bt-menu" id="bt-menu" aria-label="Abrir menu"><i class="ico" style="--i:url(icones/menu.svg)"></i></button>
+      <h1 id="titulo"></h1>
+      <span class="saldo-topo" id="saldo-topo"></span>
+    </header>
+    <div id="pagina"></div>
+  </main>
+</div>
+
+<!-- formulário (novo / editar), aberto como folha sobre a página -->
+<dialog id="dlg-form" class="folha">
+  <form method="dialog" id="form" novalidate>
+    <div class="folha-cab"><h2 id="form-titulo"></h2>
+      <button type="button" class="bt-x" value="cancelar" aria-label="Fechar" data-fechar><i class="ico" style="--i:url(icones/fechar.svg)"></i></button></div>
+    <div id="form-campos" class="campos"></div>
+    <p class="erro" id="form-erro" role="alert"></p>
+    <div class="folha-pe">
+      <button type="submit" class="bt cheio" id="form-salvar">Salvar</button>
+      <button type="button" class="bt" data-fechar>Cancelar</button>
+      <span id="form-acoes" class="form-acoes"></span>
+      <span class="espaco"></span>
+      <button type="button" class="bt perigo" id="form-excluir">Excluir…</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- confirmação (Excluir sempre pede) -->
+<dialog id="dlg-confirma" class="folha pequena">
+  <form method="dialog">
+    <h2 id="conf-titulo"></h2>
+    <p id="conf-texto"></p>
+    <div class="folha-pe">
+      <button value="sim" class="bt perigo cheio-perigo" id="conf-sim">Excluir</button>
+      <button value="nao" class="bt">Cancelar</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Menu: cópia de segurança, tema, dados de exemplo -->
+<dialog id="dlg-opcoes" class="folha pequena">
+  <form method="dialog">
+    <div class="folha-cab"><h2>Menu</h2>
+      <button class="bt-x" value="x" aria-label="Fechar"><i class="ico" style="--i:url(icones/fechar.svg)"></i></button></div>
+    <div class="lista-opcoes">
+      <button type="button" class="opcao" id="op-salvar"><b>Salvar cópia / enviar para o computador</b><span>Baixa um arquivo com todos os dados. Guarde no Google Drive. No computador: Arquivo › Receber dados do iPad.</span></button>
+      <button type="button" class="opcao" id="op-restaurar"><b>Receber dados do computador…</b><span>Escolha o arquivo que o computador mandou (Arquivo › Enviar dados para o iPad) ou uma cópia salva. Troca os dados deste iPad.</span></button>
+      <button type="button" class="opcao" id="op-tema"><b id="op-tema-txt">Modo claro</b><span>Troca as cores do programa.</span></button>
+      <button type="button" class="opcao" id="op-exemplo"><b>Carregar dados de exemplo</b><span>Só para testar. Troca os dados atuais por um evento de exemplo.</span></button>
+    </div>
+    <p class="mudo pequeno" id="op-info"></p>
+  </form>
+  <input type="file" id="arquivo-copia" accept=".json,application/json" hidden>
+</dialog>
+
+<!-- relatório e cupom: folha branca por cima do app, pronta para imprimir ou salvar em PDF -->
+<div class="impressao" id="impressao" hidden>
+  <div class="imp-barra">
+    <button type="button" class="bt cheio" id="imp-imprimir">Imprimir ou salvar em PDF</button>
+    <button type="button" class="bt" id="imp-fechar">Fechar</button>
+  </div>
+  <div id="imp-conteudo"></div>
+</div>
+<style id="estilo-pagina"></style>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+<script src="pagamentos.js"></script>
+<script src="relatorio.js"></script>
+</body>
+</html>

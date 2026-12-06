@@ -1,0 +1,7 @@
+<!-- Ícone próprio do Controle Financeiro FJJEM: equipes -->
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="9" cy="8" r="3.2"/>
+  <polyline points="3,20.5 3.13,19.36 3.52,18.26 4.15,17.27 4.99,16.41 6,15.74 7.15,15.27 8.37,15.03 9.63,15.03 10.85,15.27 12,15.74 13.01,16.41 13.85,17.27 14.48,18.26 14.87,19.36 15,20.5"/>
+  <circle cx="17" cy="9" r="2.4"/>
+  <polyline points="15.96,16.06 16.87,15.9 17.78,15.99 18.65,16.31 19.44,16.85 20.09,17.58 20.59,18.47 20.9,19.46 21,20.5"/>
+</svg>

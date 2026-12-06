@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Island Pro Grappling — ícone</title>
+  <path fill="#ffffff" d="M26 61 L128 24 L230 61 V140 C230 196 188 228 128 248 C68 228 26 196 26 140 Z"/>
+  <path fill="#0033a0" d="M42 72 L128 41 L214 72 V140 C214 186 180 212 128 230 C76 212 42 186 42 140 Z"/>
+  <path fill="#ffffff" d="M84 76 H172 V104 H148 V164 H172 V192 H84 V164 H108 V104 H84 Z"/>
+  <path fill="#da291c" d="M128 41 L214 72 V84 L128 53 L42 84 V72 Z"/>
+</svg>
